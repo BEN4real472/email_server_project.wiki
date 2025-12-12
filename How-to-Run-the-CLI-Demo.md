@@ -25,5 +25,3 @@ Demo email server started with 4 demo users.
 5. Process outbound queue now
 0. Quit
 
-The CLI allows users to list registered users, send emails, view inboxes,
-process outbound queues, and inspect sent messages.
