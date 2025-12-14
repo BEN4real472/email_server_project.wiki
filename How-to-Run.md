@@ -1,6 +1,6 @@
-# How to Run
+How to Run
 
-## Install dependencies
+Install dependencies
 ```bash
 pip install -r requirements.txt
 
